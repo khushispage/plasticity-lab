@@ -1,0 +1,6 @@
+method,seeds,first_task_accuracy,last_10_tasks_accuracy,spread_between_seeds_sd,worst_seed,sleeping_cells_at_end,seeds_that_struggled,median_struggle_point,seconds_per_run
+no_fix,10,1.000,0.133,0.005,0.126,0.500,10/10,9,17.1
+frozen,10,1.000,0.099,0.006,0.093,0.002,10/10,4,0.3
+refresh,10,1.000,0.914,0.031,0.881,0.146,0/10,never,11.0
+wake_up,10,1.000,0.975,0.011,0.958,0.006,0/10,never,8.2
+partial_restart,10,1.000,0.656,0.042,0.573,0.331,10/10,15,8.0
